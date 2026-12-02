@@ -1,0 +1,8 @@
+{
+  "name": "HamrohAI",
+  "description": "Ovozli va matnli buyruqlar orqali Telegram hisobingizni tasdiqlash bilan boshqaruvchi aqlli yordamchi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

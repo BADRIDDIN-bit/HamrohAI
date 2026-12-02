@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">HamrohAI</string>
+    <string name="nav_assistant">Yordamchi</string>
+    <string name="nav_telegram">Telegram</string>
+    <string name="nav_history">Tarix</string>
+
+    <string name="assistant_subtitle">Ovozli va matnli Telegram yordamchi</string>
+    <string name="telegram_connected_badge">Telegram ulangan</string>
+    <string name="telegram_disconnected_badge">Telegram ulanmagan</string>
+    <string name="command_input_placeholder">Buyruq yozing: masalan, Aliga salom deb yoz…</string>
+    <string name="confirm_and_send">Tasdiqlash va yuborish</string>
+    <string name="cancel_action">Bekor qilish</string>
+    <string name="voice_listening">Tinglayapman… gapiring</string>
+    <string name="voice_tap_to_speak">Ovozli buyruq berish</string>
+    <string name="mic_permission_rationale">Ovozli buyruqlar berish uchun mikrofon ruxsati kerak.</string>
+
+    <string name="telegram_connect_title">Telegram hisobini ulash</string>
+    <string name="telegram_phone_label">Telefon raqam</string>
+    <string name="telegram_phone_hint">+998 90 123 45 67</string>
+    <string name="telegram_send_code">Kod yuborish</string>
+    <string name="telegram_code_label">Tasdiqlash kodi</string>
+    <string name="telegram_verify_code">Kodni tasdiqlash</string>
+    <string name="telegram_2fa_label">2FA bulutli parol</string>
+    <string name="telegram_verify_2fa">Parolni tasdiqlash</string>
+    <string name="telegram_logout">Hisobdan chiqish</string>
+
+    <string name="history_title">Buyruqlar tarixi</string>
+    <string name="history_empty">Hali bajarilgan buyruqlar yo\'q. Yordamchiga birinchi buyrug\'ingizni bering.</string>
+</resources>
